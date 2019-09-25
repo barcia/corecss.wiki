@@ -1,4 +1,4 @@
-# Changelog
+> Changelog until change the release notes to [/releases](https://github.com/barcia/standarize/releases/latest)
 
 ## 3.0.1 - 2019-06-17
 ### Added
